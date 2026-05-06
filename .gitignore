@@ -1,0 +1,90 @@
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Virtual envs ──────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── IDE / OS ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Notebooks ─────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ── Large artefacts (default-ignore, then whitelist below) ────────
+*.csv
+*.parquet
+*.pkl
+*.pkl.gz
+*.npz
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.zip
+*.tar.gz
+
+# ── Data: ignore everything except sample/, models/, reference/ ───
+data/*
+!data/sample/
+!data/models/
+!data/reference/
+!data/README.md
+# Whitelist binaries within those dirs
+!data/sample/**
+!data/models/**
+!data/reference/**
+
+# Tiny JSONs anywhere in src are fine
+!src/**/*.json
+
+# ── Logs / scratch ────────────────────────────────────────────────
+*.log
+logs/
+_*.txt
+_*.csv
+scratch/
+
+# ── Secrets ───────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*config_local*
+pipeline_config.json
+ask_simulator.py
+
+# ── Test/coverage ─────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/

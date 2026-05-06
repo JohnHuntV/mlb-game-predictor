@@ -1,0 +1,437 @@
+{
+  "baseline_logloss": 1.4342407233257521,
+  "n_repeats": 2,
+  "n_sample": 25000,
+  "results": [
+    {
+      "feature": "pit_bb_pct",
+      "delta_logloss": 0.011767938925001276,
+      "std": 0.00010643118943154395
+    },
+    {
+      "feature": "pit_fip",
+      "delta_logloss": 0.010538873422897832,
+      "std": 4.9726532517113675e-05
+    },
+    {
+      "feature": "mx_wtd_k",
+      "delta_logloss": 0.006370260627132529,
+      "std": 0.0003857102961322134
+    },
+    {
+      "feature": "pit_k_pct",
+      "delta_logloss": 0.006220788396279153,
+      "std": 3.1387753787304185e-05
+    },
+    {
+      "feature": "pit_opp_iso",
+      "delta_logloss": 0.006028783476325961,
+      "std": 3.1698730961871036e-05
+    },
+    {
+      "feature": "pit_vs_hand_iso",
+      "delta_logloss": 0.0059058936979055066,
+      "std": 5.254260857534554e-05
+    },
+    {
+      "feature": "pit_whip",
+      "delta_logloss": 0.003946084414425344,
+      "std": 0.00016527667266352797
+    },
+    {
+      "feature": "pit_vs_hand_k_pct",
+      "delta_logloss": 0.003875423734756467,
+      "std": 0.00011462470960599269
+    },
+    {
+      "feature": "pit_pa",
+      "delta_logloss": 0.0025223441537834956,
+      "std": 0.00014074586619872154
+    },
+    {
+      "feature": "pit_opp_woba",
+      "delta_logloss": 0.0020585845206553266,
+      "std": 1.1658040024675742e-05
+    },
+    {
+      "feature": "bat_chase_rate",
+      "delta_logloss": 0.0017138987250039373,
+      "std": 0.00029095401471324056
+    },
+    {
+      "feature": "platoon_adv",
+      "delta_logloss": 0.0011846455767103858,
+      "std": 8.383480180063074e-05
+    },
+    {
+      "feature": "bat_whiff_rate",
+      "delta_logloss": 0.001151024407827439,
+      "std": 3.181352047643138e-05
+    },
+    {
+      "feature": "mx_p1_bat_woba",
+      "delta_logloss": 0.0008585103358342838,
+      "std": 7.791333857443128e-05
+    },
+    {
+      "feature": "mx_wtd_woba",
+      "delta_logloss": 0.0006741446715964328,
+      "std": 0.00012438473548492812
+    },
+    {
+      "feature": "bat_max_ev",
+      "delta_logloss": 0.0005144819968588843,
+      "std": 7.019693895571333e-05
+    },
+    {
+      "feature": "bat_avg_la",
+      "delta_logloss": 0.00047804190225453347,
+      "std": 7.21398260645767e-05
+    },
+    {
+      "feature": "pit_vs_hand_woba",
+      "delta_logloss": 0.0004216598676304306,
+      "std": 0.00014114739294635026
+    },
+    {
+      "feature": "zone_cmd_vs_discipline",
+      "delta_logloss": 0.0003871099576537862,
+      "std": 2.6661715496256733e-05
+    },
+    {
+      "feature": "bat_grp_brk_whiff",
+      "delta_logloss": 0.0002922609010335142,
+      "std": 0.00010370994026154268
+    },
+    {
+      "feature": "mx_wtd_whiff",
+      "delta_logloss": 0.00028394684734300846,
+      "std": 0.00010627755359249313
+    },
+    {
+      "feature": "bat_zone_swing",
+      "delta_logloss": 0.00027901673172825436,
+      "std": 0.00016511259018725521
+    },
+    {
+      "feature": "bat_grp_fb_woba",
+      "delta_logloss": 0.0002716700366093283,
+      "std": 6.495075800161398e-05
+    },
+    {
+      "feature": "discipline_gap",
+      "delta_logloss": 0.00024850781555263435,
+      "std": 6.0269628773590433e-05
+    },
+    {
+      "feature": "mx_worst_bat_woba",
+      "delta_logloss": 0.00023801890742702891,
+      "std": 3.762883470603828e-05
+    },
+    {
+      "feature": "bat_avg_ev",
+      "delta_logloss": 0.0002223188979526558,
+      "std": 1.3425683115686482e-05
+    },
+    {
+      "feature": "bat_bb_pct",
+      "delta_logloss": 0.00021195170550469822,
+      "std": 9.675626170990714e-05
+    },
+    {
+      "feature": "mx_p2_bat_woba",
+      "delta_logloss": 0.0001840942842349369,
+      "std": 9.94955290331001e-05
+    },
+    {
+      "feature": "walk_matchup",
+      "delta_logloss": 0.00016464621206369046,
+      "std": 8.369430299581815e-05
+    },
+    {
+      "feature": "ctx_is_home",
+      "delta_logloss": 0.00015651954128070855,
+      "std": 6.640162132254268e-05
+    },
+    {
+      "feature": "bat_zone_contact",
+      "delta_logloss": 0.000156232500750475,
+      "std": 8.545613968324872e-05
+    },
+    {
+      "feature": "ctx_park_run_factor",
+      "delta_logloss": 0.00015151124803225446,
+      "std": 3.884379856100573e-06
+    },
+    {
+      "feature": "bat_grp_off_woba",
+      "delta_logloss": 0.00014488743507456991,
+      "std": 2.9718300068592995e-06
+    },
+    {
+      "feature": "bat_spray_var",
+      "delta_logloss": 0.00013790496578203193,
+      "std": 0.00012157166541293396
+    },
+    {
+      "feature": "fstrike_vs_swing",
+      "delta_logloss": 0.00013568493562932105,
+      "std": 1.2485347466117958e-05
+    },
+    {
+      "feature": "bat_grp_fb_whiff",
+      "delta_logloss": 0.0001257075659231166,
+      "std": 7.259772133361153e-05
+    },
+    {
+      "feature": "pit_behind_bb_pct",
+      "delta_logloss": 0.00012493729886042804,
+      "std": 9.150591306472666e-05
+    },
+    {
+      "feature": "bat_grp_off_whiff",
+      "delta_logloss": 0.00012047914720625386,
+      "std": 3.137953412668537e-05
+    },
+    {
+      "feature": "mx_p1_pit_stuff",
+      "delta_logloss": 0.00011745000267482375,
+      "std": 1.6505855838566674e-05
+    },
+    {
+      "feature": "pit_fb_usage",
+      "delta_logloss": 0.00011448459669693989,
+      "std": 9.265956206094828e-06
+    },
+    {
+      "feature": "pit_off_whiff",
+      "delta_logloss": 0.0001131639663259909,
+      "std": 2.2241576717596523e-05
+    },
+    {
+      "feature": "bat_pa",
+      "delta_logloss": 0.00010557564322899449,
+      "std": 3.514581086794255e-05
+    },
+    {
+      "feature": "mx_p2_bat_whiff",
+      "delta_logloss": 0.00010255541064552176,
+      "std": 2.4608291539829352e-05
+    },
+    {
+      "feature": "ctx_park_hr_factor",
+      "delta_logloss": 8.308864751094269e-05,
+      "std": 6.788565137139102e-05
+    },
+    {
+      "feature": "pit_brk_whiff",
+      "delta_logloss": 5.7190555109998265e-05,
+      "std": 3.713633447521847e-05
+    },
+    {
+      "feature": "mx_best_pit_whiff",
+      "delta_logloss": 5.610912097242515e-05,
+      "std": 3.4361947803041026e-05
+    },
+    {
+      "feature": "bat_grp_brk_woba",
+      "delta_logloss": 5.4256863155410784e-05,
+      "std": 2.5945794388082533e-05
+    },
+    {
+      "feature": "mx_p1_pit_whiff",
+      "delta_logloss": 5.127295571338841e-05,
+      "std": 1.544038907264067e-05
+    },
+    {
+      "feature": "pit_n_pitches",
+      "delta_logloss": 4.701867468148713e-05,
+      "std": 2.4075503114673324e-05
+    },
+    {
+      "feature": "mx_p1_bat_whiff",
+      "delta_logloss": 4.302521291288386e-05,
+      "std": 5.72126649647231e-05
+    },
+    {
+      "feature": "pit_ahead_k_pct",
+      "delta_logloss": 3.5086345298807053e-05,
+      "std": 1.603845155784267e-05
+    },
+    {
+      "feature": "pit_brk_usage",
+      "delta_logloss": 3.1071857993558716e-05,
+      "std": 5.5248945122543525e-05
+    },
+    {
+      "feature": "bat_plat_delta_k_pct",
+      "delta_logloss": 2.8504209215851617e-05,
+      "std": 9.515867172904535e-06
+    },
+    {
+      "feature": "mx_p2_pit_whiff",
+      "delta_logloss": 2.0994758189840645e-05,
+      "std": 2.8935745829739012e-05
+    },
+    {
+      "feature": "bat_babip",
+      "delta_logloss": 1.9072212994020177e-05,
+      "std": 1.3517007641627998e-05
+    },
+    {
+      "feature": "pit_fb_velo",
+      "delta_logloss": 1.460664129326883e-05,
+      "std": 3.647042537635592e-06
+    },
+    {
+      "feature": "pit_brk_stuff",
+      "delta_logloss": 1.101419148141769e-05,
+      "std": 3.0010165574911873e-05
+    },
+    {
+      "feature": "ev_velo_ratio",
+      "delta_logloss": 9.313720664039238e-06,
+      "std": 2.417944101851255e-05
+    },
+    {
+      "feature": "bat_woba",
+      "delta_logloss": 8.445191339023772e-06,
+      "std": 5.1173900886047896e-05
+    },
+    {
+      "feature": "mx_p3_bat_woba",
+      "delta_logloss": 7.220187165923875e-06,
+      "std": 3.91654719427148e-05
+    },
+    {
+      "feature": "bat_k_pct",
+      "delta_logloss": 2.4909607860834626e-06,
+      "std": 2.1409963118390607e-05
+    },
+    {
+      "feature": "bat_iso",
+      "delta_logloss": 1.4052536053688058e-06,
+      "std": 5.750483114030924e-05
+    },
+    {
+      "feature": "k_mismatch",
+      "delta_logloss": -8.268630282692868e-07,
+      "std": 3.237717944903906e-05
+    },
+    {
+      "feature": "pit_brk_velo",
+      "delta_logloss": -3.3189321609894407e-06,
+      "std": 4.456767285077046e-05
+    },
+    {
+      "feature": "pit_off_stuff",
+      "delta_logloss": -5.412891543321585e-06,
+      "std": 2.7781106898383534e-05
+    },
+    {
+      "feature": "pit_brk_pct_total",
+      "delta_logloss": -1.2791334038086966e-05,
+      "std": 1.5058560824399159e-05
+    },
+    {
+      "feature": "pit_off_velo",
+      "delta_logloss": -1.3938361974275004e-05,
+      "std": 2.5102933770559943e-06
+    },
+    {
+      "feature": "pit_fb_stuff",
+      "delta_logloss": -1.740074685463444e-05,
+      "std": 2.6541722102702003e-05
+    },
+    {
+      "feature": "mx_p3_pit_stuff",
+      "delta_logloss": -2.046860835713815e-05,
+      "std": 1.187699561566724e-05
+    },
+    {
+      "feature": "pit_fb_whiff",
+      "delta_logloss": -2.3066549984962492e-05,
+      "std": 4.188630460255638e-07
+    },
+    {
+      "feature": "bat_1b_rate",
+      "delta_logloss": -2.3975828142508426e-05,
+      "std": 3.897227834637196e-05
+    },
+    {
+      "feature": "pit_off_pct_total",
+      "delta_logloss": -2.4338888626296296e-05,
+      "std": 9.961997531338085e-07
+    },
+    {
+      "feature": "pit_tto_slg_rise",
+      "delta_logloss": -2.4833577717653377e-05,
+      "std": 1.4118322140377337e-05
+    },
+    {
+      "feature": "mx_p3_pit_whiff",
+      "delta_logloss": -3.124577157365138e-05,
+      "std": 6.0019208298900395e-06
+    },
+    {
+      "feature": "pit_fb_pct_total",
+      "delta_logloss": -3.3443135060928775e-05,
+      "std": 1.021180034199709e-06
+    },
+    {
+      "feature": "pit_off_usage",
+      "delta_logloss": -3.380348217518758e-05,
+      "std": 5.363912289890749e-06
+    },
+    {
+      "feature": "bat_hr_rate",
+      "delta_logloss": -3.398939308485449e-05,
+      "std": 1.1491377780559198e-05
+    },
+    {
+      "feature": "contact_whiff",
+      "delta_logloss": -4.1399360613758596e-05,
+      "std": 8.405423599477935e-06
+    },
+    {
+      "feature": "bat_plat_delta_woba",
+      "delta_logloss": -6.152008368198736e-05,
+      "std": 7.255811035999926e-06
+    },
+    {
+      "feature": "pit_tto_k_dropoff",
+      "delta_logloss": -6.181880885702817e-05,
+      "std": 7.180899705305777e-05
+    },
+    {
+      "feature": "bat_2b_rate",
+      "delta_logloss": -6.785157605271319e-05,
+      "std": 6.113485556802356e-05
+    },
+    {
+      "feature": "pit_zone_pct",
+      "delta_logloss": -7.983754524198972e-05,
+      "std": 2.2564077641895608e-05
+    },
+    {
+      "feature": "power_stuff",
+      "delta_logloss": -8.708243386201797e-05,
+      "std": 6.761970020918717e-06
+    },
+    {
+      "feature": "mx_p2_pit_stuff",
+      "delta_logloss": -9.350807591268495e-05,
+      "std": 7.960508067117456e-05
+    },
+    {
+      "feature": "mx_p3_bat_whiff",
+      "delta_logloss": -0.0001177990737802892,
+      "std": 1.880643899399015e-05
+    },
+    {
+      "feature": "woba_gap",
+      "delta_logloss": -0.00014586675724737042,
+      "std": 3.2166113419496156e-05
+    }
+  ]
+}

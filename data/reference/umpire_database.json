@@ -1,0 +1,682 @@
+{
+  "league_csr": 0.315,
+  "n_umpires": 96,
+  "shrink_prior_pitches": 1500.0,
+  "alpha_k": 0.65,
+  "alpha_bb": 0.45,
+  "max_factor_dev": 0.1,
+  "umpires": {
+    "Phil Cuzzi": {
+      "k_factor": 1.0379,
+      "bb_factor": 0.9737,
+      "n_pitches": 8501,
+      "csr": 0.3367,
+      "csr_shrunk": 0.3334
+    },
+    "Chris Segal": {
+      "k_factor": 1.0279,
+      "bb_factor": 0.9807,
+      "n_pitches": 8315,
+      "csr": 0.331,
+      "csr_shrunk": 0.3285
+    },
+    "Larry Vanover": {
+      "k_factor": 1.0251,
+      "bb_factor": 0.9826,
+      "n_pitches": 3914,
+      "csr": 0.3319,
+      "csr_shrunk": 0.3272
+    },
+    "Rob Drake": {
+      "k_factor": 1.0237,
+      "bb_factor": 0.9836,
+      "n_pitches": 4345,
+      "csr": 0.3305,
+      "csr_shrunk": 0.3265
+    },
+    "Jansen Visconti": {
+      "k_factor": 1.0216,
+      "bb_factor": 0.985,
+      "n_pitches": 8772,
+      "csr": 0.3273,
+      "csr_shrunk": 0.3255
+    },
+    "Mike Estabrook": {
+      "k_factor": 1.0214,
+      "bb_factor": 0.9852,
+      "n_pitches": 7952,
+      "csr": 0.3273,
+      "csr_shrunk": 0.3254
+    },
+    "Lance Barrett": {
+      "k_factor": 1.0208,
+      "bb_factor": 0.9856,
+      "n_pitches": 8526,
+      "csr": 0.3269,
+      "csr_shrunk": 0.3251
+    },
+    "Brian Walsh": {
+      "k_factor": 1.0196,
+      "bb_factor": 0.9864,
+      "n_pitches": 9323,
+      "csr": 0.3261,
+      "csr_shrunk": 0.3245
+    },
+    "Doug Eddings": {
+      "k_factor": 1.0194,
+      "bb_factor": 0.9866,
+      "n_pitches": 8701,
+      "csr": 0.3261,
+      "csr_shrunk": 0.3244
+    },
+    "Dan Iassogna": {
+      "k_factor": 1.0178,
+      "bb_factor": 0.9877,
+      "n_pitches": 8030,
+      "csr": 0.3253,
+      "csr_shrunk": 0.3237
+    },
+    "Ron Kulpa": {
+      "k_factor": 1.0178,
+      "bb_factor": 0.9877,
+      "n_pitches": 3294,
+      "csr": 0.3276,
+      "csr_shrunk": 0.3236
+    },
+    "D.J. Reyburn": {
+      "k_factor": 1.0174,
+      "bb_factor": 0.9879,
+      "n_pitches": 7853,
+      "csr": 0.3251,
+      "csr_shrunk": 0.3235
+    },
+    "Ryan Blakney": {
+      "k_factor": 1.0167,
+      "bb_factor": 0.9884,
+      "n_pitches": 7653,
+      "csr": 0.3247,
+      "csr_shrunk": 0.3231
+    },
+    "Adam Beck": {
+      "k_factor": 1.015,
+      "bb_factor": 0.9896,
+      "n_pitches": 8502,
+      "csr": 0.3236,
+      "csr_shrunk": 0.3223
+    },
+    "Brian O'Nora": {
+      "k_factor": 1.0149,
+      "bb_factor": 0.9897,
+      "n_pitches": 7932,
+      "csr": 0.3236,
+      "csr_shrunk": 0.3223
+    },
+    "Bill Miller": {
+      "k_factor": 1.0145,
+      "bb_factor": 0.9899,
+      "n_pitches": 8847,
+      "csr": 0.3233,
+      "csr_shrunk": 0.3221
+    },
+    "Mark Ripperger": {
+      "k_factor": 1.0144,
+      "bb_factor": 0.99,
+      "n_pitches": 8349,
+      "csr": 0.3233,
+      "csr_shrunk": 0.322
+    },
+    "Vic Carapazza": {
+      "k_factor": 1.013,
+      "bb_factor": 0.991,
+      "n_pitches": 9272,
+      "csr": 0.3224,
+      "csr_shrunk": 0.3213
+    },
+    "Gabe Morales": {
+      "k_factor": 1.0124,
+      "bb_factor": 0.9914,
+      "n_pitches": 8687,
+      "csr": 0.3221,
+      "csr_shrunk": 0.3211
+    },
+    "Ramon De Jesus": {
+      "k_factor": 1.0124,
+      "bb_factor": 0.9914,
+      "n_pitches": 8893,
+      "csr": 0.3221,
+      "csr_shrunk": 0.321
+    },
+    "Roberto Ortiz": {
+      "k_factor": 1.0123,
+      "bb_factor": 0.9915,
+      "n_pitches": 7938,
+      "csr": 0.3221,
+      "csr_shrunk": 0.321
+    },
+    "Chris Conroy": {
+      "k_factor": 1.0119,
+      "bb_factor": 0.9918,
+      "n_pitches": 7093,
+      "csr": 0.322,
+      "csr_shrunk": 0.3208
+    },
+    "Mike Muchlinski": {
+      "k_factor": 1.0113,
+      "bb_factor": 0.9922,
+      "n_pitches": 8376,
+      "csr": 0.3215,
+      "csr_shrunk": 0.3205
+    },
+    "Marvin Hudson": {
+      "k_factor": 1.011,
+      "bb_factor": 0.9924,
+      "n_pitches": 7831,
+      "csr": 0.3214,
+      "csr_shrunk": 0.3204
+    },
+    "Ben May": {
+      "k_factor": 1.011,
+      "bb_factor": 0.9924,
+      "n_pitches": 8007,
+      "csr": 0.3213,
+      "csr_shrunk": 0.3203
+    },
+    "Jim Wolf": {
+      "k_factor": 1.0109,
+      "bb_factor": 0.9925,
+      "n_pitches": 7702,
+      "csr": 0.3213,
+      "csr_shrunk": 0.3203
+    },
+    "Tripp Gibson": {
+      "k_factor": 1.0107,
+      "bb_factor": 0.9926,
+      "n_pitches": 7520,
+      "csr": 0.3213,
+      "csr_shrunk": 0.3202
+    },
+    "Tom Hanahan": {
+      "k_factor": 1.0105,
+      "bb_factor": 0.9927,
+      "n_pitches": 7570,
+      "csr": 0.3211,
+      "csr_shrunk": 0.3201
+    },
+    "Stu Scheurwater": {
+      "k_factor": 1.0098,
+      "bb_factor": 0.9932,
+      "n_pitches": 8856,
+      "csr": 0.3206,
+      "csr_shrunk": 0.3198
+    },
+    "Tony Randazzo": {
+      "k_factor": 1.0074,
+      "bb_factor": 0.9949,
+      "n_pitches": 7663,
+      "csr": 0.3193,
+      "csr_shrunk": 0.3186
+    },
+    "Nick Mahrley": {
+      "k_factor": 1.007,
+      "bb_factor": 0.9951,
+      "n_pitches": 7825,
+      "csr": 0.3191,
+      "csr_shrunk": 0.3185
+    },
+    "Emil Jimenez": {
+      "k_factor": 1.0067,
+      "bb_factor": 0.9953,
+      "n_pitches": 8791,
+      "csr": 0.3188,
+      "csr_shrunk": 0.3183
+    },
+    "Cory Blaser": {
+      "k_factor": 1.0058,
+      "bb_factor": 0.996,
+      "n_pitches": 7626,
+      "csr": 0.3184,
+      "csr_shrunk": 0.3178
+    },
+    "Jeremie Rehak": {
+      "k_factor": 1.0055,
+      "bb_factor": 0.9962,
+      "n_pitches": 7756,
+      "csr": 0.3182,
+      "csr_shrunk": 0.3177
+    },
+    "Laz Diaz": {
+      "k_factor": 1.0051,
+      "bb_factor": 0.9965,
+      "n_pitches": 8414,
+      "csr": 0.3179,
+      "csr_shrunk": 0.3175
+    },
+    "Chad Fairchild": {
+      "k_factor": 1.0042,
+      "bb_factor": 0.9971,
+      "n_pitches": 7733,
+      "csr": 0.3175,
+      "csr_shrunk": 0.3171
+    },
+    "Edwin Jimenez": {
+      "k_factor": 1.0035,
+      "bb_factor": 0.9976,
+      "n_pitches": 6224,
+      "csr": 0.3172,
+      "csr_shrunk": 0.3167
+    },
+    "Alex MacKay": {
+      "k_factor": 1.0035,
+      "bb_factor": 0.9976,
+      "n_pitches": 8008,
+      "csr": 0.3171,
+      "csr_shrunk": 0.3167
+    },
+    "Jordan Baker": {
+      "k_factor": 1.0033,
+      "bb_factor": 0.9977,
+      "n_pitches": 8365,
+      "csr": 0.3169,
+      "csr_shrunk": 0.3166
+    },
+    "Nestor Ceja": {
+      "k_factor": 1.0033,
+      "bb_factor": 0.9977,
+      "n_pitches": 8065,
+      "csr": 0.3169,
+      "csr_shrunk": 0.3166
+    },
+    "Alex Tosi": {
+      "k_factor": 1.0028,
+      "bb_factor": 0.9981,
+      "n_pitches": 7883,
+      "csr": 0.3166,
+      "csr_shrunk": 0.3164
+    },
+    "CB Bucknor": {
+      "k_factor": 1.0024,
+      "bb_factor": 0.9983,
+      "n_pitches": 8030,
+      "csr": 0.3164,
+      "csr_shrunk": 0.3162
+    },
+    "Paul Clemons": {
+      "k_factor": 1.0024,
+      "bb_factor": 0.9983,
+      "n_pitches": 8233,
+      "csr": 0.3164,
+      "csr_shrunk": 0.3162
+    },
+    "Dan Merzel": {
+      "k_factor": 1.0016,
+      "bb_factor": 0.9989,
+      "n_pitches": 8315,
+      "csr": 0.3159,
+      "csr_shrunk": 0.3158
+    },
+    "Ryan Additon": {
+      "k_factor": 1.0012,
+      "bb_factor": 0.9992,
+      "n_pitches": 8178,
+      "csr": 0.3157,
+      "csr_shrunk": 0.3156
+    },
+    "David Rackley": {
+      "k_factor": 1.0005,
+      "bb_factor": 0.9997,
+      "n_pitches": 8807,
+      "csr": 0.3153,
+      "csr_shrunk": 0.3153
+    },
+    "John Tumpane": {
+      "k_factor": 1.0001,
+      "bb_factor": 0.9999,
+      "n_pitches": 8042,
+      "csr": 0.3151,
+      "csr_shrunk": 0.3151
+    },
+    "Chad Whitson": {
+      "k_factor": 0.9998,
+      "bb_factor": 1.0001,
+      "n_pitches": 6862,
+      "csr": 0.3149,
+      "csr_shrunk": 0.3149
+    },
+    "Alan Porter": {
+      "k_factor": 0.9994,
+      "bb_factor": 1.0004,
+      "n_pitches": 8713,
+      "csr": 0.3147,
+      "csr_shrunk": 0.3148
+    },
+    "Brennan Miller": {
+      "k_factor": 0.9991,
+      "bb_factor": 1.0006,
+      "n_pitches": 8337,
+      "csr": 0.3145,
+      "csr_shrunk": 0.3146
+    },
+    "Manny Gonzalez": {
+      "k_factor": 0.998,
+      "bb_factor": 1.0014,
+      "n_pitches": 7551,
+      "csr": 0.3139,
+      "csr_shrunk": 0.3141
+    },
+    "Angel Hernandez": {
+      "k_factor": 0.9972,
+      "bb_factor": 1.0019,
+      "n_pitches": 1390,
+      "csr": 0.3122,
+      "csr_shrunk": 0.3137
+    },
+    "James Hoye": {
+      "k_factor": 0.9971,
+      "bb_factor": 1.002,
+      "n_pitches": 8239,
+      "csr": 0.3134,
+      "csr_shrunk": 0.3136
+    },
+    "Austin Jones": {
+      "k_factor": 0.9967,
+      "bb_factor": 1.0023,
+      "n_pitches": 4950,
+      "csr": 0.3129,
+      "csr_shrunk": 0.3134
+    },
+    "Steven Jaschinski": {
+      "k_factor": 0.9965,
+      "bb_factor": 1.0024,
+      "n_pitches": 605,
+      "csr": 0.3091,
+      "csr_shrunk": 0.3133
+    },
+    "Sean Barber": {
+      "k_factor": 0.9959,
+      "bb_factor": 1.0028,
+      "n_pitches": 7970,
+      "csr": 0.3127,
+      "csr_shrunk": 0.313
+    },
+    "John Bacon": {
+      "k_factor": 0.9957,
+      "bb_factor": 1.003,
+      "n_pitches": 7410,
+      "csr": 0.3126,
+      "csr_shrunk": 0.313
+    },
+    "Malachi Moore": {
+      "k_factor": 0.9956,
+      "bb_factor": 1.003,
+      "n_pitches": 8239,
+      "csr": 0.3125,
+      "csr_shrunk": 0.3129
+    },
+    "Jacob Metz": {
+      "k_factor": 0.9947,
+      "bb_factor": 1.0037,
+      "n_pitches": 4192,
+      "csr": 0.3115,
+      "csr_shrunk": 0.3125
+    },
+    "Dexter Kelley": {
+      "k_factor": 0.9943,
+      "bb_factor": 1.004,
+      "n_pitches": 561,
+      "csr": 0.3048,
+      "csr_shrunk": 0.3123
+    },
+    "John Libka": {
+      "k_factor": 0.994,
+      "bb_factor": 1.0041,
+      "n_pitches": 8340,
+      "csr": 0.3116,
+      "csr_shrunk": 0.3121
+    },
+    "Todd Tichenor": {
+      "k_factor": 0.9928,
+      "bb_factor": 1.005,
+      "n_pitches": 7730,
+      "csr": 0.3109,
+      "csr_shrunk": 0.3115
+    },
+    "Erich Bacchus": {
+      "k_factor": 0.9921,
+      "bb_factor": 1.0055,
+      "n_pitches": 8017,
+      "csr": 0.3105,
+      "csr_shrunk": 0.3112
+    },
+    "Adam Hamari": {
+      "k_factor": 0.992,
+      "bb_factor": 1.0055,
+      "n_pitches": 8709,
+      "csr": 0.3105,
+      "csr_shrunk": 0.3112
+    },
+    "Clint Vondrak": {
+      "k_factor": 0.9909,
+      "bb_factor": 1.0063,
+      "n_pitches": 8578,
+      "csr": 0.3099,
+      "csr_shrunk": 0.3106
+    },
+    "Jen Pawol": {
+      "k_factor": 0.9907,
+      "bb_factor": 1.0064,
+      "n_pitches": 888,
+      "csr": 0.3029,
+      "csr_shrunk": 0.3105
+    },
+    "Dan Bellino": {
+      "k_factor": 0.9901,
+      "bb_factor": 1.0068,
+      "n_pitches": 8555,
+      "csr": 0.3094,
+      "csr_shrunk": 0.3102
+    },
+    "Brock Ballou": {
+      "k_factor": 0.99,
+      "bb_factor": 1.0069,
+      "n_pitches": 5101,
+      "csr": 0.3088,
+      "csr_shrunk": 0.3102
+    },
+    "Mark Carlson": {
+      "k_factor": 0.9893,
+      "bb_factor": 1.0074,
+      "n_pitches": 4708,
+      "csr": 0.3082,
+      "csr_shrunk": 0.3099
+    },
+    "Chris Guccione": {
+      "k_factor": 0.9892,
+      "bb_factor": 1.0074,
+      "n_pitches": 7068,
+      "csr": 0.3087,
+      "csr_shrunk": 0.3098
+    },
+    "Ryan Wills": {
+      "k_factor": 0.9891,
+      "bb_factor": 1.0076,
+      "n_pitches": 8898,
+      "csr": 0.3088,
+      "csr_shrunk": 0.3097
+    },
+    "Nate Tomlinson": {
+      "k_factor": 0.9883,
+      "bb_factor": 1.0081,
+      "n_pitches": 7446,
+      "csr": 0.3082,
+      "csr_shrunk": 0.3094
+    },
+    "Shane Livensparger": {
+      "k_factor": 0.9882,
+      "bb_factor": 1.0081,
+      "n_pitches": 5407,
+      "csr": 0.3077,
+      "csr_shrunk": 0.3093
+    },
+    "Hunter Wendelstedt": {
+      "k_factor": 0.9874,
+      "bb_factor": 1.0087,
+      "n_pitches": 4775,
+      "csr": 0.307,
+      "csr_shrunk": 0.3089
+    },
+    "Brian Knight": {
+      "k_factor": 0.9873,
+      "bb_factor": 1.0088,
+      "n_pitches": 2280,
+      "csr": 0.3048,
+      "csr_shrunk": 0.3089
+    },
+    "Adrian Johnson": {
+      "k_factor": 0.9855,
+      "bb_factor": 1.01,
+      "n_pitches": 8514,
+      "csr": 0.3068,
+      "csr_shrunk": 0.308
+    },
+    "Bruce Dreckman": {
+      "k_factor": 0.985,
+      "bb_factor": 1.0104,
+      "n_pitches": 7090,
+      "csr": 0.3062,
+      "csr_shrunk": 0.3077
+    },
+    "Quinn Wolcott": {
+      "k_factor": 0.9844,
+      "bb_factor": 1.0108,
+      "n_pitches": 8096,
+      "csr": 0.3061,
+      "csr_shrunk": 0.3075
+    },
+    "Andy Fletcher": {
+      "k_factor": 0.9843,
+      "bb_factor": 1.0109,
+      "n_pitches": 9278,
+      "csr": 0.3062,
+      "csr_shrunk": 0.3074
+    },
+    "Charlie Ramos": {
+      "k_factor": 0.9838,
+      "bb_factor": 1.0112,
+      "n_pitches": 8740,
+      "csr": 0.3058,
+      "csr_shrunk": 0.3072
+    },
+    "Mark Wegner": {
+      "k_factor": 0.9835,
+      "bb_factor": 1.0114,
+      "n_pitches": 7094,
+      "csr": 0.3053,
+      "csr_shrunk": 0.307
+    },
+    "Jeremy Riggs": {
+      "k_factor": 0.9831,
+      "bb_factor": 1.0117,
+      "n_pitches": 1888,
+      "csr": 0.3003,
+      "csr_shrunk": 0.3068
+    },
+    "Junior Valentine": {
+      "k_factor": 0.9825,
+      "bb_factor": 1.0121,
+      "n_pitches": 7146,
+      "csr": 0.3048,
+      "csr_shrunk": 0.3066
+    },
+    "David Arrieta": {
+      "k_factor": 0.9825,
+      "bb_factor": 1.0121,
+      "n_pitches": 1826,
+      "csr": 0.2996,
+      "csr_shrunk": 0.3065
+    },
+    "Derek Thomas": {
+      "k_factor": 0.9822,
+      "bb_factor": 1.0123,
+      "n_pitches": 7836,
+      "csr": 0.3047,
+      "csr_shrunk": 0.3064
+    },
+    "Alfonso M\u00e1rquez": {
+      "k_factor": 0.9805,
+      "bb_factor": 1.0135,
+      "n_pitches": 8456,
+      "csr": 0.3039,
+      "csr_shrunk": 0.3056
+    },
+    "Edwin Moscoso": {
+      "k_factor": 0.9795,
+      "bb_factor": 1.0142,
+      "n_pitches": 8465,
+      "csr": 0.3034,
+      "csr_shrunk": 0.3051
+    },
+    "Tyler Jones": {
+      "k_factor": 0.9788,
+      "bb_factor": 1.0147,
+      "n_pitches": 789,
+      "csr": 0.2852,
+      "csr_shrunk": 0.3047
+    },
+    "Will Little": {
+      "k_factor": 0.9778,
+      "bb_factor": 1.0154,
+      "n_pitches": 6662,
+      "csr": 0.3019,
+      "csr_shrunk": 0.3043
+    },
+    "Willie Traynor": {
+      "k_factor": 0.9752,
+      "bb_factor": 1.0172,
+      "n_pitches": 2208,
+      "csr": 0.2948,
+      "csr_shrunk": 0.303
+    },
+    "Carlos Torres": {
+      "k_factor": 0.9744,
+      "bb_factor": 1.0177,
+      "n_pitches": 8560,
+      "csr": 0.3005,
+      "csr_shrunk": 0.3026
+    },
+    "Nic Lentz": {
+      "k_factor": 0.9703,
+      "bb_factor": 1.0206,
+      "n_pitches": 8235,
+      "csr": 0.298,
+      "csr_shrunk": 0.3006
+    },
+    "Scott Barry": {
+      "k_factor": 0.9699,
+      "bb_factor": 1.0208,
+      "n_pitches": 7541,
+      "csr": 0.2976,
+      "csr_shrunk": 0.3005
+    },
+    "Jonathan Parra": {
+      "k_factor": 0.968,
+      "bb_factor": 1.0221,
+      "n_pitches": 4194,
+      "csr": 0.294,
+      "csr_shrunk": 0.2995
+    },
+    "James Jean": {
+      "k_factor": 0.9649,
+      "bb_factor": 1.0243,
+      "n_pitches": 4079,
+      "csr": 0.2917,
+      "csr_shrunk": 0.298
+    },
+    "Lance Barksdale": {
+      "k_factor": 0.9603,
+      "bb_factor": 1.0275,
+      "n_pitches": 9019,
+      "csr": 0.2926,
+      "csr_shrunk": 0.2958
+    }
+  }
+}

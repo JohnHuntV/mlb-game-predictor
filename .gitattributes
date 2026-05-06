@@ -1,0 +1,20 @@
+# Default: let git decide for text, leave binary alone.
+* text=auto
+
+# LightGBM Booster files are text but newline-sensitive.
+# DO NOT let git convert line endings or the model fails to load.
+*.txt -text
+
+# Pickled calibrators, npz embeddings, etc. — binary.
+*.pkl binary
+*.pkl.gz binary
+*.npz binary
+*.parquet binary
+
+# Markdown / source: normalize to LF.
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
